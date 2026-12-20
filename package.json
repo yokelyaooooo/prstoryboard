@@ -1,0 +1,49 @@
+{
+  "name": "prstoryboard",
+  "version": "0.1.0",
+  "description": "Turn any git diff, branch comparison, commit range, or .patch file into an interactive visual PR Storyboard with module impact graph, risk heatmap, and guided reviewer checklist — zero API keys, zero cloud, zero runtime dependencies.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "prstoryboard": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/prstoryboard.test.mjs",
+    "demo": "node dist/cli.js --demo",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "pr",
+    "code-review",
+    "git-diff",
+    "storyboard",
+    "static-analysis",
+    "risk-heatmap",
+    "developer-tools",
+    "patch",
+    "zero-dependencies",
+    "cli"
+  ],
+  "author": "yokelyaooooo <2521800398@qq.com>",
+  "license": "MIT",
+  "repository": "git+https://github.com/yokelyaooooo/prstoryboard.git",
+  "homepage": "https://github.com/yokelyaooooo/prstoryboard#readme",
+  "bugs": {
+    "url": "https://github.com/yokelyaooooo/prstoryboard/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

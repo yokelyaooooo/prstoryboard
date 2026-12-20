@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="22" viewBox="0 0 236 22" role="img" aria-label="prstoryboard: risk 52 high · 25m">
+  <title>prstoryboard: risk 52 high · 25m</title>
+  <rect width="236" height="22" rx="4" fill="#070d14"/>
+  <rect x="0.5" y="0.5" width="235" height="21" rx="3.5" fill="none" stroke="#1e3a52"/>
+  <rect x="1" y="1" width="93" height="20" rx="3" fill="#0d1b2a"/>
+  <rect x="94" y="1" width="141" height="20" rx="3" fill="#0b1521"/>
+  <rect x="94" y="1" width="3" height="20" fill="#f59e0b"/>
+  <text x="12" y="14.5" fill="#e6eef8" font-family="JetBrains Mono, Cascadia Code, monospace" font-size="10.5" font-weight="600">prstoryboard</text>
+  <circle cx="105" cy="11" r="3" fill="#f59e0b"/>
+  <text x="113" y="14.5" fill="#f59e0b" font-family="JetBrains Mono, Cascadia Code, monospace" font-size="10.5" font-weight="600">risk 52 high · 25m</text>
+</svg>
